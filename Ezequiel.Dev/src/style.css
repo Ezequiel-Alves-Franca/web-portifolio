@@ -136,12 +136,12 @@
     }
     .background-sky {
       width: 100%;
-      
+      display: none;
     }
     .hero-profile{
       align-items: center; 
       display: flex;
-      width: 100%;
+      width: 650px;
       position: relative;
       top:130px;
     }
@@ -150,10 +150,10 @@
       align-items: center;
       justify-content: center;
       left: 50%;
-      top: 30%;
-      transform: translate(-50%, -50%);
+      transform: translatey(-50%);
       width: 100%;
       background-color: rgba(67, 67, 67, 0.587);
+      
     }
     .hero-image {
       display: none;
@@ -163,13 +163,17 @@
 @media (max-width: 568px) {
     .background-sky {
       height: 50%;
+      display: none;
     }
     .hero-profile{
       align-items: center; 
       display: flex;
-      width: 100%;
+      width: 230px;
+      height: 200px;
       position: relative;
-      top:215px;
+      transform: translateY(-50%);
+      border-radius: 100%;
+      border: 15px solid rgb(207, 247, 247);
     }
     .hero-content {
       left: 50%;
