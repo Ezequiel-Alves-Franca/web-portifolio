@@ -22,7 +22,7 @@ jobs:
       - name: Configure AWS credentials
         uses: aws-actions/configure-aws-credentials@v2
         with:
-          role-to-assume: ${{ secrets.AWS_ROLE_ARN }}
+          role-to-assume: ${{ secret.arn:aws:iam::456015014104:role/iam-role-githubactions }}
           aws-region: us-east-1
 
       - name: Deploy to S3
