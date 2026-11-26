@@ -17,12 +17,12 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v3
+        uses: actions/checkout@v4
 
       - name: Configure AWS credentials
-        uses: aws-actions/configure-aws-credentials@v2
+        uses: aws-actions/configure-aws-credentials@v4
         with:
-          role-to-assume: ${{ secret.arn:aws:iam::456015014104:role/iam-role-githubactions }}
+          role-to-assume: arn:aws:iam::456015014104:role/iam-role-githubactions
           aws-region: us-east-1
 
       - name: Deploy to S3
