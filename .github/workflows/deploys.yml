@@ -27,4 +27,4 @@ jobs:
 
       - name: Deploy to S3
         run: |
-          aws s3 sync Ezequiel.Dev/ s3://amzn-s3-portifolio-cloud --delete
+          aws s3 sync Ezequiel.Dev/ s3://www.ezecloud.com.br --delete
